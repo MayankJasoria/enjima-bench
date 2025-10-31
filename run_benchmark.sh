@@ -1,5 +1,10 @@
 #!/bin/bash
 
+if [ $# -lt 3 ]; then
+	echo "Usage: /run_benchmark.sh <EXP_NAME> <DURATION_SEC> <NUM_REPETITIONS> <DIRECTIVES>"
+	exit 0
+fi
+
 SETUP_FILE="bench.yaml"
 CONF_FILE="conf/enjima-config.yaml"
 ENV_FILE=".env"

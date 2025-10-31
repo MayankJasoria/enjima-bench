@@ -323,7 +323,7 @@ public:
         std::tuple<int, int, int, int> key = std::make_tuple(xWay, lane, curPos, dir);
         if (inputEvent.GetSpeed() == 0) {
             auto emplaceResult = stopped_[key].emplace(vid, std::make_pair(0, time));
-            emplaceResult.first++;
+            emplaceResult.first->second.first++;
         }
         else {
             if (ptrToReported_ != nullptr && ptrToResults_ != nullptr) {
