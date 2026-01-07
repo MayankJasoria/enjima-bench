@@ -1,6 +1,6 @@
 #!/bin/bash
 
-ENJIMA_DIR=$HOME/src/enjima
+ENJIMA_DIR=../enjima-lib
 INCLUDE_TARGET_DIR="./include"
 API_DIR_SUFFIX="enjima/api"
 CORE_DIR_SUFFIX="enjima/core"

@@ -42,5 +42,4 @@ cmake-*/**
 .idea/**
 analysis-scripts/.idea/**
 
-core*
 .env
